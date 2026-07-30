@@ -28,4 +28,4 @@ Algoritmo generadorDeNumeroPrimosHastaN
 FinAlgoritmo
 
 //  link parte 1: https://github.com/Andresfelipe634/eva_1.git
-//  link parte 2: 
+//  link parte 2: https://github.com/cardenaslaura350-stack/LAURA-CARDENAS.git
